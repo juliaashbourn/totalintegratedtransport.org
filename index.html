@@ -1,128 +1,247 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>HUNANIMA - Machines Agricoles Simples</title>
-  <style>
-    body {
-      margin: 0;
-      font-family: Arial, sans-serif;
-      background-color: #fefefe;
-      color: #333;
-    }
-    header {
-      background-color: #2e7d32; /* Vert foncé */
-      color: #fdd835; /* Jaune vif */
-      padding: 20px;
-      text-align: center;
-    }
-    header h1 {
-      margin: 0;
-      font-size: 2.5em;
-    }
-    header p {
-      margin: 5px 0 0;
-      font-size: 1.2em;
-    }
-    nav {
-      background-color: #fdd835;
-      padding: 10px;
-      text-align: center;
-    }
-    nav a {
-      margin: 0 15px;
-      text-decoration: none;
-      font-weight: bold;
-      color: #2e7d32;
-    }
-    .hero {
-      background: url('https://i.pinimg.com/550x/a9/df/51/a9df5172829f8c05f5b92f97553d41ae.jpg') no-repeat center center/cover;
-      height: 350px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      color: white;
-      text-shadow: 2px 2px 4px #000;
-      font-size: 2em;
-    }
-    section {
-      padding: 50px 20px;
-      text-align: center;
-    }
-    section h2 {
-      color: #2e7d32;
-      margin-bottom: 20px;
-    }
-    .gallery {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 20px;
-    }
-    .gallery img {
-      width: 280px;
-      height: 180px;
-      object-fit: cover;
-      border-radius: 8px;
-      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
-    }
-    footer {
-      background-color: #2e7d32;
-      color: #fff;
-      text-align: center;
-      padding: 20px;
-    }
-    footer p {
-      margin: 5px 0;
-    }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Total Integrated Transport Services LLC | Global Freight & Logistics Backbone</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;900&family=Inter:wght@300;400;600;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body { background-color: #11141a; color: #e2e8f0; font-family: 'Inter', sans-serif; overflow-x: hidden; }
+        .font-impact { font-family: 'Barlow Condensed', sans-serif; }
+        .font-mono { font-family: 'JetBrains Mono', monospace; }
+        
+        /* Industrial Color Palette */
+        .text-orange-cargo { color: #ff5a00; }
+        .bg-orange-cargo { background-color: #ff5a00; }
+        .border-orange-cargo { border-color: #ff5a00; }
+        
+        /* Freight Grid Lines */
+        .freight-grid {
+            background-image: linear-gradient(rgba(255, 90, 0, 0.015) 1px, transparent 1px),
+                              linear-gradient(90deg, rgba(255, 90, 0, 0.015) 1px, transparent 1px);
+            background-size: 60px 60px;
+        }
+        
+        /* Long Scroll Animations */
+        .reveal { transition: all 1.2s cubic-bezier(0.16, 1, 0.3, 1); opacity: 0; transform: translateX(-30px); }
+        .reveal.active { opacity: 1; transform: translateX(0); }
+        
+        /* Custom Industrial Scrollbar */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #11141a; }
+        ::-webkit-scrollbar-thumb { background: #ff5a00; }
+
+        .btn-cargo {
+            position: relative;
+            transition: all 0.3s ease;
+        }
+        .btn-cargo:hover {
+            background-color: #ffffff;
+            color: #11141a;
+            transform: translateY(-2px);
+        }
+    </style>
 </head>
-<body>
+<body class="antialiased freight-grid">
 
-  <header>
-    <h1>HUNANIMA</h1>
-    <p>Machines Agricoles Simples et Fiables</p>
-  </header>
+    <!-- Industrial Mechanical Framing Lines -->
+    <div class="fixed top-0 left-8 w-[1px] h-full bg-orange-cargo/10 pointer-events-none z-0"></div>
+    <div class="fixed top-0 right-8 w-[1px] h-full bg-orange-cargo/10 pointer-events-none z-0"></div>
 
-  <nav>
-    <a href="#about">À propos</a>
-    <a href="#gallery">Galerie</a>
-    <a href="#contact">Contact</a>
-  </nav>
+    <!-- Logistics Tracking Glass Navigation -->
+    <nav class="fixed w-full z-50 py-4 px-6 md:px-12 bg-[#11141a]/90 backdrop-blur-md border-b-2 border-orange-cargo">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <div class="font-impact text-2xl md:text-3xl tracking-tight text-white flex items-center gap-2">
+                TOTAL INTEGRATED <span class="text-orange-cargo font-light">TRANSPORT</span>
+            </div>
+            <div class="hidden lg:flex items-center space-x-10 font-mono text-xs tracking-wider uppercase font-bold">
+                <a href="#manifest" class="text-zinc-400 hover:text-orange-cargo transition">[01 / Manifest]</a>
+                <a href="#freight-array" class="text-zinc-400 hover:text-orange-cargo transition">[02 / Freight Sectors]</a>
+                <a href="#enclave" class="text-zinc-400 hover:text-orange-cargo transition">[03 / Transit Policy]</a>
+                <a href="#contact" class="bg-orange-cargo text-white px-5 py-2 rounded-none btn-cargo tracking-normal font-sans text-xs font-bold">Route Request</a>
+            </div>
+        </div>
+    </nav>
 
-  <div class="hero">
-    <p>Votre partenaire pour des machines agricoles durables</p>
-  </div>
+    <!-- Stage 1: Kinetic Heavy Transport Hub (Hero) -->
+    <section class="min-h-screen flex items-center justify-center relative px-6 z-10 pt-20">
+        <div class="max-w-7xl mx-auto grid lg:grid-cols-12 gap-12 items-center w-full">
+            <div class="lg:col-span-7">
+                <div class="inline-flex items-center gap-2 px-3 py-1 bg-orange-cargo/10 border border-orange-cargo/30 rounded-none mb-6">
+                    <span class="w-2 h-2 bg-orange-cargo animate-ping"></span>
+                    <span class="text-orange-cargo font-mono text-[10px] tracking-widest uppercase font-bold">Transit Engine Status: operational</span>
+                </div>
+                <h1 class="font-impact text-5xl md:text-8xl font-black text-white leading-none uppercase tracking-tight mb-6">
+                    MOVING THE <br><span class="text-transparent bg-clip-text bg-gradient-to-r from-orange-cargo to-yellow-500">GLOBAL BACKBONE.</span>
+                </h1>
+                <p class="text-zinc-400 text-sm md:text-base max-w-xl leading-relaxed mb-10 font-light">
+                    Total Integrated Transport Services LLC coordinates high-capacity freight routing, supply chain distribution, and tactical asset warehousing across synchronized global logistics infrastructure.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="#freight-array" class="bg-orange-cargo text-white font-mono text-xs tracking-wider uppercase px-8 py-4 rounded-none btn-cargo font-bold text-center">Scan Fleet Logistics</a>
+                    <a href="tel:17317319620" class="text-white font-mono text-xs border border-zinc-800 bg-zinc-900/50 px-8 py-4 hover:border-orange-cargo transition duration-300 text-center flex items-center justify-center gap-2">
+                        <span class="text-orange-cargo">■</span> +1 (731) 731-9620
+                    </a>
+                </div>
+            </div>
+            
+            <!-- High-Contrast Heavy Logistics Cargo Artwork -->
+            <div class="lg:col-span-5 relative h-[50vh] lg:h-[65vh] w-full bg-zinc-900 border-l-4 border-orange-cargo p-2">
+                <div class="w-full h-full relative overflow-hidden group">
+                    <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?q=80&w=800&auto=format&fit=crop" class="w-full h-full object-cover brightness-90 group-hover:scale-105 transition duration-700 filter contrast-125 saturate-50" alt="Global Supply Chain Logistics Warehouse Cargo Operations Stacked Shipping Containers">
+                    <div class="absolute inset-0 bg-gradient-to-t from-[#11141a] via-transparent to-transparent"></div>
+                </div>
+                <div class="absolute top-4 right-4 font-mono text-[10px] text-white bg-black/80 px-3 py-1 border border-zinc-800">// FREIGHT_HUB_03</div>
+            </div>
+        </div>
+    </section>
 
-  <section id="about">
-    <h2>À propos de nous</h2>
-    <p>
-      Chez <strong>HUNANIMA</strong>, nous nous spécialisons dans la fabrication et la distribution de 
-      <strong>machines agricoles simples</strong> pour faciliter le travail des agriculteurs. 
-      Nos solutions combinent <em>durabilité, efficacité et innovation</em> afin de répondre aux besoins de toutes les exploitations.
-    </p>
-  </section>
+    <!-- Stage 2: Validated Manifest & Freight Registry (Deep Scroll 1) -->
+    <section id="manifest" class="py-44 px-6 md:px-12 bg-zinc-950/60 border-y border-zinc-900 relative">
+        <div class="max-w-7xl mx-auto grid lg:grid-cols-12 gap-12 items-start">
+            <div class="lg:col-span-4 reveal">
+                <span class="text-orange-cargo font-mono tracking-widest text-[10px] uppercase font-bold block mb-3">// OFFICIAL CARGO MANIFEST</span>
+                <h2 class="font-impact text-3xl md:text-5xl font-black text-white tracking-wide uppercase">
+                    REGULATORY DISPATCH LOG
+                </h2>
+                <div class="w-24 h-[3px] bg-orange-cargo mt-4"></div>
+            </div>
+            <div class="lg:col-span-8 reveal text-zinc-300 text-sm md:text-base space-y-6 leading-relaxed font-light">
+                <p>
+                    As systematically filed under the regulatory oversight records of **Screenshot 2026-06-05 123412.jpg**, Total Integrated Transport Services LLC is legally operating within the industry classification of **"Transportation and Warehousing"** and **"Support Activities for Transportation"**. Directed under the administrative leadership of key principal Christopher Linn, our distribution networks reference their corporate destination node at:
+                </p>
+                <div class="bg-[#11141a] border border-zinc-800 p-6 font-mono text-xs rounded-none text-orange-cargo tracking-wider max-w-xl">
+                    <p class="text-zinc-500 mb-2">// PRIMARY TERMINAL ROUTING ANCHOR:</p>
+                    <p class="text-white font-sans text-sm font-bold">344 NE Country Vlg, Albany, OR, 97231-1593, United States</p>
+                </div>
+            </div>
+        </div>
+    </section>
 
-  <section id="gallery">
-    <h2>Nos Machines</h2>
-    <div class="gallery">
-      <img src="http://ogden_images.s3.amazonaws.com/www.motherearthnews.com/images/2014/11/22234423/Boaz-Mini-Combine-jpg.jpg" alt="Mini moissonneuse">
-      <img src="https://krs-agro.ru/products/zagotovka_kormov/elho/19/7.jpg" alt="Machine agricole">
-      <img src="https://img.mod-network.net/files/images/6218ac69d37fb/SimpleFarmSilov1000_6222.jpg" alt="Équipement agricole simple">
-    </div>
-  </section>
+    <!-- Stage 3: Operational Logistics & Transit Fields (Deep Scroll 2) -->
+    <section id="freight-array" class="py-48 px-6 md:px-12">
+        <div class="max-w-7xl mx-auto">
+            <div class="mb-32 text-center reveal">
+                <span class="text-orange-cargo font-mono uppercase tracking-[0.3em] text-[10px] font-bold block mb-2">Integrated Transit Protocols // 02</span>
+                <h2 class="font-impact text-4xl md:text-6xl font-black text-white uppercase">SUPPLY CHAIN MATRICES</h2>
+            </div>
 
-  <section id="contact">
-    <h2>Contactez-nous</h2>
-    <p><strong>Email :</strong> admin@tyusex.shop</p>
-    <p><strong>Téléphone :</strong> +33 7 38 50 26 36</p>
-    <p><strong>Adresse :</strong> Avenue Baratier, Montmorency, 95160, France</p>
-  </section>
+            <!-- Asymmetric Industrial Layout Grid -->
+            <div class="grid lg:grid-cols-3 gap-8">
+                <!-- Transit Box 1 -->
+                <div class="bg-zinc-900/40 p-5 border border-zinc-900 rounded-none hover:border-orange-cargo/50 transition duration-500 reveal group">
+                    <div class="overflow-hidden mb-6 h-60 bg-zinc-950">
+                        <img src="https://images.unsplash.com/photo-1578575437130-527eed3abbec?q=80&w=600&auto=format&fit=crop" class="w-full h-full object-cover filter saturate-50 contrast-125 group-hover:filter-none transition duration-500" alt="Global Commercial Cargo Freight Logistics Air Shipping Industry">
+                    </div>
+                    <span class="text-orange-cargo font-mono text-[10px] font-bold block mb-2">MODE // TRANSIT_ALPHA</span>
+                    <h3 class="font-impact text-2xl text-white uppercase mb-2">Freight Transportation Arrangement</h3>
+                    <p class="text-zinc-400 text-xs leading-relaxed font-light">Cross-border freight coordination, route consolidation optimization, and multi-modal cargo allocation maps.</p>
+                </div>
 
-  <footer>
-    <p>&copy; 2025 HUNANIMA - Tous droits réservés.</p>
-  </footer>
+                <!-- Transit Box 2 -->
+                <div class="bg-zinc-900/40 p-5 border border-zinc-900 rounded-none hover:border-orange-cargo/50 transition duration-500 reveal lg:translate-y-8 group">
+                    <div class="overflow-hidden mb-6 h-60 bg-zinc-950">
+                        <img src="https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?q=80&w=600&auto=format&fit=crop" class="w-full h-full object-cover filter saturate-50 contrast-125 group-hover:filter-none transition duration-500" alt="Heavy Semi Truck Fleet Commercial Transport Highway Road Freight">
+                    </div>
+                    <span class="text-white font-mono text-[10px] font-bold block mb-2">MODE // TRANSIT_BETA</span>
+                    <h3 class="font-impact text-2xl text-white uppercase mb-2">General Freight Trucking</h3>
+                    <p class="text-zinc-400 text-xs leading-relaxed font-light">Comprehensive overland network dispatch, temperature-controlled long-haul routes, and localized courier arrays.</p>
+                </div>
 
+                <!-- Transit Box 3 -->
+                <div class="bg-zinc-900/40 p-5 border border-zinc-900 rounded-none hover:border-orange-cargo/50 transition duration-500 reveal group">
+                    <div class="overflow-hidden mb-6 h-60 bg-zinc-950">
+                        <img src="https://images.unsplash.com/photo-1494412519320-aa613dfb7738?q=80&w=600&auto=format&fit=crop" class="w-full h-full object-cover filter saturate-50 contrast-125 group-hover:filter-none transition duration-500" alt="Industrial Marine Cargo Sea Vessel Logistics Freight Port Transshipment">
+                    </div>
+                    <span class="text-orange-cargo font-mono text-[10px] font-bold block mb-2">MODE // TRANSIT_GAMMA</span>
+                    <h3 class="font-impact text-2xl text-white uppercase mb-2">Warehousing & Support</h3>
+                    <p class="text-zinc-400 text-xs leading-relaxed font-light">Highly secure fulfillment centers, tactical inventory management, and specialized maritime transit support modules.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stage 4: Monolithic Heavy Machinery Structural Banner (Deep Scroll 3) -->
+    <section class="h-[60vh] relative overflow-hidden bg-black border-t-2 border-orange-cargo">
+        <img src="https://images.unsplash.com/photo-1516575150278-77136aed6920?q=80&w=1200&auto=format&fit=crop" class="absolute inset-0 w-full h-full object-cover opacity-15 filter contrast-150 saturate-0" alt="Commercial Rail Cargo Freight Train Moving Industrial Shipments Background">
+        <div class="absolute inset-0 flex items-center justify-center text-center px-6">
+            <div class="max-w-4xl reveal">
+                <span class="text-orange-cargo font-mono text-xs tracking-[0.4em] uppercase font-bold block mb-4">// CORE INTEGRATION DIRECTIVE</span>
+                <h3 class="font-impact text-3xl md:text-5xl text-zinc-100 font-normal tracking-wide uppercase leading-tight">
+                    "Synchronized transportation streams operating under rigid tactical security parameters."
+                </h3>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stage 5: Transit Cargo Insulation Framework (Deep Scroll 4) -->
+    <section id="enclave" class="py-44 px-6 md:px-12 bg-zinc-950">
+        <div class="max-w-4xl mx-auto bg-zinc-900 border border-zinc-800 p-6 md:p-12 rounded-none reveal relative">
+            <div class="absolute top-0 left-0 w-[4px] h-full bg-orange-cargo"></div>
+            <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center mb-8 pb-4 border-b border-zinc-800">
+                <div>
+                    <h3 class="font-impact text-xl font-bold text-white tracking-wide uppercase">FREIGHT FLOW INSULATION PRIVACY MATRIX</h3>
+                    <p class="text-zinc-500 font-mono text-[10px] uppercase tracking-wider mt-1">Logistics Security Protocol // 2026</p>
+                </div>
+                <div class="mt-4 sm:mt-0 text-[10px] font-mono font-bold text-orange-cargo border border-orange-cargo/30 px-3 py-1 bg-orange-cargo/5 tracking-wider uppercase">Secure Manifest // Sealed</div>
+            </div>
+            <div class="h-48 overflow-y-scroll pr-2 text-xs font-mono tracking-wide leading-relaxed text-zinc-400">
+                <p class="text-white font-bold mb-3">SYSTEM PARITY RECOGNIZED: JUNE 2026</p>
+                <p class="mb-4">Total Integrated Transport Services LLC maintains completely isolated communications architecture to thoroughly shield freight logs, manifest ledgers, and operational route parameters from open internet indexing spiders.</p>
+                
+                <h4 class="text-orange-cargo font-bold mt-4 mb-1">01 // Communication Terminal Boundaries</h4>
+                <p class="mb-4">All corporate transmissions sent through our core terminal email box (contact@totalintegratedtransport.org) or physical gateway node (+1 731-731-9620) are sealed against multi-tenant public extraction.</p>
+                
+                <h4 class="text-white font-bold mt-4 mb-1">02 // Route Architecture Safeguards</h4>
+                <p class="mb-4">Supply chain schedules, freight tracking histories, and specialized distribution paths are fully decoupled from public ledger search indices.</p>
+                
+                <h4 class="text-white font-bold mt-4 mb-1">03 // Jurisdictional Framework</h4>
+                <p>All active shipping schedules, warehousing documentation, and routing arrangements adhere strictly to the territorial laws established in Albany, Oregon, United States.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stage 6: Industrial Terminal Footer (Deep Scroll 5) -->
+    <footer id="contact" class="py-28 px-6 md:px-12 bg-[#0a0c10] text-zinc-500 border-t-2 border-orange-cargo relative z-10">
+        <div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-16">
+            <div>
+                <h2 class="font-impact text-4xl md:text-6xl font-black mb-10 text-white tracking-tight uppercase">LOGISTICS INTERFACE</h2>
+                <div class="space-y-8">
+                    <div>
+                        <span class="text-zinc-600 font-mono text-[9px] tracking-widest block mb-1 uppercase font-bold">Secure Core Gateway Mail</span>
+                        <a href="mailto:contact@totalintegratedtransport.org" class="text-xl md:text-2xl font-bold text-orange-cargo hover:text-white transition tracking-wide break-all font-mono">contact@totalintegratedtransport.org</a>
+                    </div>
+                    <div>
+                        <span class="text-zinc-600 font-mono text-[9px] tracking-widest block mb-1 uppercase font-bold">Analog System Dispatch Node</span>
+                        <a href="tel:17317319620" class="text-xl md:text-2xl font-bold text-white hover:text-orange-cargo transition tracking-wide font-mono">+1 (731) 731-9620</a>
+                    </div>
+                </div>
+            </div>
+            <div class="lg:text-right flex flex-col justify-end items-start lg:items-end">
+                <span class="text-zinc-600 font-mono text-[9px] tracking-widest block mb-2 uppercase font-bold">Primary Base Coordinates</span>
+                <p class="font-impact text-xl md:text-2xl font-medium leading-tight text-zinc-300 tracking-wide uppercase">
+                    344 NE Country Vlg<br>
+                    Albany, OR, 97231-1593<br>
+                    United States
+                </p>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto mt-24 pt-8 border-t border-zinc-900/40 flex flex-col md:flex-row justify-between text-[9px] text-zinc-600 uppercase tracking-widest font-mono">
+            <p>&copy; TOTAL INTEGRATED TRANSPORT SERVICES LLC. FREIGHT PROTOCOLS SIGNED.</p>
+            <p>DISPATCH HUB // ALBANY, OREGON, USA</p>
+        </div>
+    </footer>
+
+    <!-- Intersection Observer Script for Industrial Slides -->
+    <script>
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) entry.target.classList.add('active');
+            });
+        }, { threshold: 0.05 });
+
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+    </script>
 </body>
 </html>
